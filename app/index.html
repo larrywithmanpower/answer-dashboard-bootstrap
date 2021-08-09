@@ -5,46 +5,56 @@ engine: ejs
 current: index
 ---
 
-<nav class="navbar navbar-expand-lg navbar-light bg-white mb-7">
+<nav class="navbar navbar-expand-lg navbar-light bg-white mb-7 navbar--style">
   <div class="container-fluid">
-    <a class="navbar-brand" href="#">Navbar</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <a class="navbar-brand navbar__logo" href="#">Assignment</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Link</a>
-        </li>
+      <ul class="navbar-nav me-auto">
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Dropdown
+          <a class="nav-link d-flex align-items-center fw-bolder text-dark pb-0" href="#" id="navbarDropdown"
+            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            All Courses
+            <i class="material-icons text-success ms-2">
+              expand_more
+            </i>
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
             <li><a class="dropdown-item" href="#">Action</a></li>
             <li><a class="dropdown-item" href="#">Another action</a></li>
-            <li><hr class="dropdown-divider"></li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
             <li><a class="dropdown-item" href="#">Something else here</a></li>
           </ul>
         </li>
-        <li class="nav-item">
-          <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+      </ul>
+      <ul class="d-flex ms-auto list-unstyled justify-content-end align-items-center mb-0 pt-2">
+        <li>
+          <a href="#" class="link-dark">
+            <i class="material-icons me-4">
+              search
+            </i>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="link-dark">
+            <i class="material-icons">
+              notifications_active
+            </i>
+          </a>
         </li>
       </ul>
-      <form class="d-flex">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
-        <button class="btn btn-outline-success" type="submit">Search</button>
-      </form>
     </div>
   </div>
 </nav>
 
 <div class="container">
-  <div class="d-flex">
-    <section>
+  <div class="d-flex justify-content-between">
+    <section class="assignmentList">
       <a href="#" class="h6 fw-bold d-flex align-items-center text-black">
         All (4)
         <i class="material-icons text-success ms-2">
@@ -52,32 +62,155 @@ current: index
         </i>
       </a>
       <div class="list-group me-3">
-        <a href="#" class="list-group-item list-group-item-action active" aria-current="true">
-          <div class="d-flex w-100 justify-content-between">
-            <h5 class="mb-1">List group item heading</h5>
-            <small>3 days ago</small>
+        <a href="#" class="list-group-item list-group-item-action" aria-current="true">
+          <div class="d-flex w-100 justify-content-between  fs-12 text-dark">
+            <p class="mb-1">Chapter Assignment 2</p>
+            <small>4 hrs ago</small>
           </div>
-          <p class="mb-1">Some placeholder content in a paragraph.</p>
-          <small>And some small print.</small>
+          <div class="d-flex w-100 justify-content-between">
+            <h5 class="mb-1 h6 fw-bold">Please check this file…</h5>
+            <small class="text-secondary">Emily Wang</small>
+          </div>
         </a>
-        <a href="#" class="list-group-item list-group-item-action">
-          <div class="d-flex w-100 justify-content-between">
-            <h5 class="mb-1">List group item heading</h5>
-            <small class="text-muted">3 days ago</small>
+        <a href="#" class="list-group-item list-group-item-action" aria-current="true">
+          <div class="d-flex w-100 justify-content-between  fs-12 text-dark">
+            <p class="mb-1">Chapter Assignment 1</p>
+            <small>12 hrs ago</small>
           </div>
-          <p class="mb-1">Some placeholder content in a paragraph.</p>
-          <small class="text-muted">And some muted small print.</small>
+          <div class="d-flex w-100 justify-content-between">
+            <h5 class="mb-1 h6 fw-bold">My Homework</h5>
+            <small class="text-secondary">David Xu</small>
+          </div>
         </a>
-        <a href="#" class="list-group-item list-group-item-action">
-          <div class="d-flex w-100 justify-content-between">
-            <h5 class="mb-1">List group item heading</h5>
-            <small class="text-muted">3 days ago</small>
+        <a href="#" class="list-group-item list-group-item-action" aria-current="true">
+          <div class="d-flex w-100 justify-content-between  fs-12 text-dark">
+            <p class="mb-1">Final Assignment</p>
+            <small>18 hrs ago</small>
           </div>
-          <p class="mb-1">Some placeholder content in a paragraph.</p>
-          <small class="text-muted">And some muted small print.</small>
+          <div class="d-flex w-100 justify-content-between">
+            <h5 class="mb-1 h6 fw-bold">Have a problem with this…</h5>
+            <small class="text-secondary">Tony Wei</small>
+          </div>
+        </a>
+        <a href="#" class="list-group-item list-group-item-action" aria-current="true">
+          <div class="d-flex w-100 justify-content-between  fs-12 text-dark">
+            <p class="mb-1">Final Assignment</p>
+            <small>19 hrs ago</small>
+          </div>
+          <div class="d-flex w-100 justify-content-between">
+            <h5 class="mb-1 h6 fw-bold">Did I do it right?</h5>
+            <small class="text-secondary">Christina Lin</small>
+          </div>
         </a>
       </div>
     </section>
-    <button type="button" class="btn btn-primary">Danger</button>
+
+    <section class="assignmentCard mb-3">
+      <p class="text-end fs-12 text-secondary mb-2">2 comments</p>
+      <div class="card">
+        <div class="card-header d-flex justify-content-between align-items-center">
+          <h5 class="mb-0">
+            <small class="fs-12 mb-1">Chapter Assignment 2 / HTML&CSS</small><br>
+            <span class="fw-bold">Please check this file for me, thanks!</span>
+          </h5>
+          <a href="#" class="link-dark pt-2">
+            <i class="material-icons">
+              more_vert
+            </i>
+          </a>
+        </div>
+        <div class="card-body">
+          <div class="d-flex justify-content-between mb-3">
+            <div class="w-25 me-2">
+              <img src="https://github.com/hexschool/webLayoutTraining1st/blob/master/week5/emilywang.jpeg?raw=true"
+                alt="Emily Wang" class="avatar">
+            </div>
+            <div class="border-bottom pb-3">
+              <h5 class="card-title h6 fw-bold mb-1">Emily Wang</h5>
+              <span class="fs-12 text-secondary">10:38 AM (4 hours ago)</span>
+              <p class="card-text lh-21 mt-3">
+                Hi Teacher, the attached file is my homework of chapter 2. And here comes a question: Why in the
+                following code the height of the <code class="text-success bg-light px-1">div</code> is bigger than the
+                height of the <code class="text-success bg-light px-1">img</code> ? There is a gap below the image, but
+                it doesn’t seems to be a padding/margin.<br>
+                What is the gap or extra space below image?
+              </p>
+              <a href="#" class="btn btn-light border d-inline-flex align-items-center">
+                <div class="iconRotated me-2">
+                  <i class="material-icons h4">
+                    attachment
+                  </i>
+
+                </div>
+                <span class="fw-bold">HW-2-David.zip</span>
+              </a>
+            </div>
+          </div>
+          <!-- second area -->
+          <div class="d-flex justify-content-between">
+            <div class="w-25 me-2">
+              <img src="https://github.com/hexschool/webLayoutTraining1st/blob/master/week5/andychen.jpeg?raw=true"
+                alt="Andy Chen (You)" class="avatar">
+            </div>
+            <div>
+              <div class="d-flex justify-content-between">
+                <div>
+                  <h5 class="card-title h6 fw-bold mb-1">Andy Chen (You)</h5>
+                  <span class="fs-12 text-secondary">13:24 AM (1 hours ago)</span>
+                </div>
+                <ul class="d-flex list-unstyled align-items-center">
+                  <li>
+                    <a href="#" class="link-dark">
+                      <i class="material-icons">
+                        star_outline
+                      </i>
+                    </a>
+                  </li>
+                  <li class="ms-4">
+                    <a href="edit.html" class="link-dark">
+                      <i class="material-icons">
+                        create
+                      </i>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <p class="card-text lh-21 mt-3">
+                Hi David, by default, an image is rendered inline, like a letter so it sits on the same line that a, b,
+                c and d sit on. There is space below that line for the descenders you find on letters like g, j, p and
+                q.
+              </p>
+              <h6 class="py-3">You can:</h6>
+              <ul class="mb-0">
+                <li>
+                  adjust the <code class="text-success bg-light px-1">vertical-align</code> of the image to position it
+                  elsewhere (e.g. the <code class="text-success bg-light px-1">middle</code> ) or
+                </li>
+                <li>
+                  change the <code class="text-success bg-light px-1">display</code> so it isn’t inline.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- footer area -->
+      <div class="d-flex justify-content-between align-items-center pt-4">
+        <div class="d-flex">
+          <i class="material-icons me-4">
+            chevron_left
+          </i>
+          <i class="material-icons">
+            chevron_right
+          </i>
+        </div>
+        <div class="d-flex">
+          <button class="btn btn-outline-success fw-bold px-6">Mark as read</button>
+          <button class="btn btn-success fw-bold ms-3 px-6">Reply</button>
+        </div>
+      </div>
+    </section>
+
+
   </div>
 </div>
